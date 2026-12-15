@@ -62,3 +62,21 @@ footer .disc{border-top:1px solid var(--line);margin-top:22px;padding-top:16px;c
 .founder-photo{aspect-ratio:1/1;max-width:340px;width:100%;border-radius:50%;background:#fdebe8;border:6px solid #fff;box-shadow:0 0 0 3px #f6f6de;display:flex;align-items:center;justify-content:center;color:#e0454d;font-weight:600;font-size:18px;margin:0 auto;object-fit:cover;display:block}
 .prose blockquote{margin:18px 0;padding:14px 20px;border-left:5px solid #f4545c;background:#fdebe8;border-radius:0 14px 14px 0;font-size:19px;color:#4a4a4a}
 @media(max-width:700px){.founder-photo{max-width:220px}}
+.top{padding:10px 20px}.hero{padding:36px 20px 44px}
+@media(max-width:760px){
+.top{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;padding:10px 16px 8px}
+.brand img{height:50px}
+.tools{justify-self:end;gap:6px}
+.tools button{font-size:13px;min-height:40px;padding:0 11px}
+nav{grid-column:1/-1;flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;white-space:nowrap;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);font-size:15px}
+.wrap{padding:0 16px}.hero{padding:22px 16px 34px}
+.hero img{width:min(260px,80%)}
+.kicker{font-size:19px}
+.dots{font-size:15px;margin-bottom:16px}.dots b{margin:0 5px}
+.hero p.lead{font-size:17px}
+.row .btn{width:100%;max-width:360px}
+section{padding:36px 0}
+.card{padding:18px}
+}
